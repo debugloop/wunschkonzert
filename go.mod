@@ -6,7 +6,7 @@ toolchain go1.24.0
 
 require (
 	github.com/a-h/templ v0.3.833
-	golang.org/x/oauth2 v0.26.0
+	golang.org/x/oauth2 v0.27.0
 )
 
 require (
